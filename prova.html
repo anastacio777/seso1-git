@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="author" content="Anastácio Ngunja Sitongua Abel">
+    <meta name="keywords" content="exame simulado, seso, sala de exame">
+    <link rel="stylesheet" href="Css/style2.css">
+    <link rel="stylesheet" href="Css/medea2.css">
+    <title>SESO</title>
+</head>
+<body>
+   
+     <div class="header">
+        <h2>Sala de Exame</h2>
+    </div>
+    <div class="line"></div>
+    <div class="exame">
+        <h3>Exame em andamento</h3>
+        <ul id="list">
+            <li id="list-content">
+                <span>Pergunta:</span>
+                <span id="controlador-pergunta">1</span>
+                <span>/40</span>
+                <span id="segundo" class="segundo">20</span>
+                <span style="color:black ; font-weight: bold;" id="s">s</span>
+            </li>
+        </ul>
+    </div>
+    <div class="Conteiner">
+    <div class="section">
+        <div class="pergunta">
+            <ul id="lista-pergunta">
+                <li id="linha-pegunta">
+                    <span id="pergunta1" style="color:black ; font-weight: bold;">Quantos anos durou a guerra civil em Angola?</span>
+                </li>
+            </ul>
+        </div> 
+         <div class="row"></div>
+         <div class="respostas">
+            <ul id="lista-resposta">
+                <li id="linha1">
+                    <span id="estiloA">A</span>
+                    <span id="resposta1">35 anos</span>
+                </li>
+                <li id="linha2">
+                    <span id="estiloA">B</span>
+                    <span id="resposta2">22 anos</span>
+                </li>
+                <li id="linha3">
+                    <span id="estiloA">C</span>
+                    <span id="resposta3">27 anos</span>
+                </li>
+                <li id="linha4">
+                    <span id="estiloA">D</span>
+                    <span id="resposta4">37 anos</span>
+                </li>
+                <li id="linha5">
+                    <span id="estiloA">E</span>
+                    <span id="resposta5">33 anos</span>
+                </li>
+            </ul>
+         </div>
+         <div class="gatilhos">
+            <button id="pular">Pular</button>
+            <button id="confirmar">Confirmar</button>
+         </div>
+    </div>
+    <div class="finish">
+        <div class="conclusao">
+            <img src="imagens/check-circle-custom (1).png" id="img">
+            <h2 id="sus">Exame concluído com sucesso</h2>
+        </div>
+        <ul id="candidato">
+            <li>
+                <span>Nome do candidato: </span>
+                <strong><span id="nome"></span></strong>
+            </li>
+            <li>
+                <span>Número total de respostas certas: </span>
+                <strong><span id="respostasCertas"></span></strong>
+            </li>
+            <li>
+                <span>Número total de respostas erradas: </span>
+                <strong><span id="respostasErradas"></span></strong>
+            </li>
+            <li>
+                <span>Nota: </span>
+                <strong><span id="nota">0</span></strong>
+                <span> valores</span>
+            </li>
+            <li>
+                <span>Resultado final: </span>
+                <strong><span id="estado"></span></strong>
+            </li>
+        </ul>
+        <p>Por favor deixe o seu comentário e sugestões clicando no botão abaixo</p>
+        <br>
+        <a href="https://wa.link/gxrk5n" id="coment">Deixar comentário</a>
+    </div>
+</div>
+
+    <script src="JS/control2.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Segoe UI';
+    background-color: rgb(237, 242, 246);
+    
+}
+
+.header{
+    background-image: linear-gradient(to right,rgb(20, 99, 255),rgb(117, 203, 253),rgb(255, 255, 255) );
+    margin-bottom: 20px;
+    text-align: left;
+    padding: 5px;
+}
+
+.header h2{
+    padding-left:70px;
+    font-size: 22px;
+    font-family: Georgia;
+    color:rgb(247, 249, 252);
+    font-weight: bold;
+}
+
+.line{
+    background-color: black;
+    height: 1px;
+    margin-bottom: 25px;
+}
+
+.exame{
+    background-color: white;
+    text-align: left;
+    padding: 10px 0px 10px 20px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.exame h3{
+    margin: 0;
+    padding: 0;
+}
+
+#list{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.section{
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    padding: 20px;
+    padding-bottom: 50px;
+    margin-top: 20px;
+    margin-bottom: 70px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+
+.pergunta ul{
+    list-style: none;
+    text-align: left;
+    padding-left: 0;
+}
+
+.segundo{
+    margin-left: 560px;
+    color: black;
+    font-weight: bold;
+}
+
+ul{
+    list-style: none;
+    text-align: left;
+    padding-left: 0;
+}
+
+.respostas li{
+    margin-bottom: 25px;
+    margin-left: 50px;
+    margin-right: 50px;
+    /*background-color: rgb(16, 87, 201);*/
+    padding: 15px 0px 15px 10px;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    cursor: pointer;
+    /*transition: .5s;
+      color: white;*/
+
+}
+
+#estiloA{
+    margin-right: 70px;
+    margin-left: 5px;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 7px;
+    padding-top: 1px;
+    padding-bottom: 2px;
+    text-align: center;
+}
+
+.gatilhos button{
+    padding:10px 20px 10px 20px;
+    margin-top: 10px;
+    font-weight: bold;
+    border-radius: 15px;
+    border: none;
+}
+
+.gatilhos{
+    text-align: left;
+    margin-left: 52px;
+}
+
+#confirmar{
+    margin-left: 425px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    transition: .5s;
+}
+
+#confirmar:hover{
+    background-color: rgb(22, 176, 22);
+}
+
+#pular{
+    cursor: pointer;
+    background-color: gray;
+    color: white;
+    transition: .5s;
+
+}
+
+#pular:hover{
+    cursor: pointer;
+    background-color: rgb(172, 170, 170);
+    color: white;
+    transition: .5s;
+
+}
+
+.finish{
+    background-color: white;
+    text-align: center;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    padding: 20px;
+    padding-bottom: 40px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    display: none
+}
+
+.conclusao{
+    position: relative;
+    text-align: left;
+    margin-left: 150px;
+}
+
+#sus{
+    position: absolute;
+    top: 0;
+    margin-left: 50px;
+    margin-bottom: 50px;
+    margin-top:4px;
+}
+
+#img{
+    width: 40px;
+}
+
+#coment{
+    text-decoration: none;
+    padding: 10px 20px 10px 20px;
+    background-color: rgb(20, 99, 255);
+    color: white;
+    margin-bottom: 50px;
+    border-radius: 15px;
+    font-weight: 500;
+}
+
+#coment:hover{
+    background-color:rgb(18, 82, 210);
+}
+
+#candidato{
+    margin-left: 110px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+

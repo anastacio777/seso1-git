@@ -1,0 +1,100 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Segoe UI';
+    background-color: rgb(237, 242, 246);
+    
+}
+
+.header{
+    background-image: linear-gradient(to right,rgb(20, 99, 255),rgb(117, 203, 253),rgb(255, 255, 255) );
+    margin-bottom: 20px;
+    text-align: left;
+    padding: 5px;
+}
+
+.header h2{
+    padding-left:70px;
+    font-size: 22px;
+    font-family: Georgia;
+    color:rgb(247, 249, 252);
+    font-weight: bold;
+}
+
+.row{
+    background-color: black;
+    height: 1px;
+}
+
+.texto{
+    padding-top: 50px;
+}
+
+
+.link{
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+
+.link a{
+    text-decoration: none;
+    font-size: 1rem;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 20px;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    transition: .5s;
+    background-image:linear-gradient(to right, rgb(0, 85, 255), rgb(0, 162, 255));
+}
+
+.regras{
+    width: 750px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    background-color: rgb(208, 233, 247);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.regra{
+    font-weight: bold;
+}
+
+.regra1{
+    text-align: left;
+    margin-left: 25px;
+}
+
+.regras li{
+    text-align: left;
+    margin-bottom: 2px;
+}
+
+footer{   
+background-image: linear-gradient(45deg, rgb(46, 46, 46), rgba(31, 30, 30, 0.842), rgb(30, 29, 29));
+height: 150px;
+color:  rgb(205, 203, 203);;
+}
+
+footer h3{
+    color: rgb(205, 203, 203);
+    padding-top: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+footer p{
+    font-family: 'Times New Roman', Times, serif;
+    color:  rgb(205, 203, 203);
+}

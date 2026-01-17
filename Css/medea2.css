@@ -1,0 +1,205 @@
+@media (max-width: 640px){
+
+    .header{
+        width: 100%;
+    }
+
+    .header h2{
+        padding-left:5px;
+        font-size: 18px;
+    }
+
+    .exame{
+        background-color: white;
+        text-align: left;
+        padding: 0;
+        width: 90%;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+        font-size: 12px;
+        padding: 10px;
+        margin-left: auto;
+        margin-bottom: auto;
+
+    }
+
+    .segundo{
+        margin-left: 280px;
+        color: black;
+        font-weight: bold;
+    }
+
+    .section{
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .respostas li{
+        margin-bottom: 25px;
+        margin-left: 1px;
+        margin-right: 1px;
+        /*background-color: rgb(16, 87, 201);*/
+        padding: 10px 0px 10px 10px;
+        border-radius: 30px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+        cursor: pointer;
+        transition: .5s;
+        /*color: white;*/
+        font-size: 11px;
+
+    }
+
+    #estiloA{
+        margin-right: 5px;
+        margin-left: 1px;
+        border: 2px solid black;
+        border-radius: 30px;
+        padding: 7px;
+        padding-top: 1px;
+        padding-bottom: 2px;
+        text-align: center;
+    }
+
+    #confirmar{
+        margin-left: 50px;
+        background-color: green;
+        color: white;
+        cursor: pointer;
+        transition: .5s;
+         font-size: 12px;
+    }
+
+    #pular{
+        margin-left: 50px;
+        font-size: 12px;
+    }
+
+    .gatilhos{
+        max-width: 100%;
+        margin-bottom: 50px;
+        margin-left: 0;
+    }
+
+    .finish{
+        width: 90%;
+        font-size: 12px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-top: 0px;
+    }
+  
+    .conclusao{
+        position: relative;
+        text-align: left;
+        margin-left: 33px;
+
+    }
+
+    #candidato{
+    margin-left: 60px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+}
+
+@media (min-width: 768px) and (max-width: 991.98px){
+        .header{
+        width: 100%;
+    }
+
+    .header h2{
+        padding-left:5px;
+        font-size: 18px;
+    }
+
+    .exame{
+        background-color: white;
+        text-align: left;
+        padding: 0;
+        width: 90%;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+        font-size: 14px;
+        padding: 10px;
+        margin-left: auto;
+        margin-bottom: auto;
+
+    }
+
+    .segundo{
+        margin-left: 530px;
+        color: black;
+        font-weight: bold;
+    }
+
+    .section{
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .respostas li{
+        margin-bottom: 25px;
+        margin-left: 5px;
+        margin-right: 5px;
+        /*background-color: rgb(16, 87, 201);*/
+        padding: 12px 0px 12px 12px;
+        border-radius: 30px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+        cursor: pointer;
+        transition: .5s;
+        /*color: white;*/
+
+    }
+
+    #estiloA{
+        margin-right: 40px;
+        margin-left: 5px;
+        border: 2px solid black;
+        border-radius: 30px;
+        padding: 7px;
+        padding-top: 1px;
+        padding-bottom: 2px;
+        text-align: center;
+    }
+
+    #confirmar{
+        margin-left: 365px;
+        background-color: green;
+        color: white;
+        cursor: pointer;
+        transition: .5s;
+         font-size: 14px;
+    }
+
+    #pular{
+        margin-left: 60px;
+        font-size: 14px;
+    }
+
+    .gatilhos{
+        max-width: 100%;
+        margin-bottom: 50px;
+        margin-left: 0;
+    }
+
+    .finish{
+        width: 90%;
+        font-size: 12px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+  
+    .conclusao{
+        position: relative;
+        text-align: left;
+        margin-left: 175px;
+
+    }
+}
